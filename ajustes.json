@@ -1,0 +1,168 @@
+{
+"redlabel": {
+"pais": "Escócia",
+"estilo": "blended escocês",
+"teor": "40%"
+},
+"whitehorse": {
+"pais": "Escócia",
+"estilo": "blended escocês",
+"teor": "40%"
+},
+"finest": {
+"pais": "Escócia",
+"estilo": "blended escocês",
+"teor": "40%"
+},
+"jack": {
+"pais": "Estados Unidos",
+"estilo": "Tennessee whiskey",
+"teor": "~40%"
+},
+"passport": {
+"pais": "Escócia, engarrafado no Brasil",
+"estilo": "blended escocês"
+},
+"jackhoney": {
+"estilo": "licor de whiskey com mel",
+"teor": "35%"
+},
+"woodford": {
+"estilo": "bourbon do Kentucky",
+"teor": "~45%"
+},
+"gold": {
+"estilo": "blended escocês"
+},
+"cuervo": {
+"estilo": "tequila ouro, mista",
+"teor": "~40%"
+},
+"tanqueray": {
+"pais": "Reino Unido",
+"teor": "47%"
+},
+"cabare": {
+"pais": "Brasil",
+"teor": "~38%"
+},
+"martini": {
+"pais": "~Brasil",
+"estilo": "vermute doce, branco e rosé",
+"teor": "~15%"
+},
+"smirnoff": {
+"pais": "~Brasil",
+"teor": "~37,5%"
+},
+"skyy": {
+"pais": "~Brasil",
+"teor": "~40%"
+},
+"orloff": {
+"teor": "~38%"
+},
+"rocks": {
+"estilo": "gin seco ou de frutas",
+"teor": "~38,5%"
+},
+"seagers": {
+"teor": "~45%"
+},
+"bacardi": {
+"pais": "~Brasil",
+"estilo": "rum branco e rum ouro",
+"teor": "~37,5%"
+},
+"montilla": {
+"estilo": "rum branco e rum ouro"
+},
+"campari": {
+"estilo": "bitter de laranja e ervas",
+"teor": "~28,5%"
+},
+"aperol": {
+"pais": "~Brasil",
+"estilo": "laranja amarga e ervas"
+},
+"cynar": {
+"estilo": "alcachofra e ervas",
+"teor": "~20%"
+},
+"licor43": {
+"estilo": "licor doce de 43 ingredientes"
+},
+"saltonbrut": {
+"estilo": "branco e rosé, seco",
+"docura": "Brut",
+"teor": "~11,5%"
+},
+"saltonmoscatel": {
+"estilo": "moscatel, doce",
+"docura": "Moscatel",
+"teor": "~7,5%",
+"vivino_avaliacoes": 700
+},
+"garibaldiprosecco": {
+"estilo": "prosecco, seco",
+"docura": "Brut"
+},
+"garibaldimoscatel": {
+"estilo": "moscatel, doce",
+"docura": "Moscatel"
+},
+"auroramoscatel": {
+"estilo": "moscatel, doce",
+"docura": "Moscatel"
+},
+"perini": {
+"estilo": "moscatel, doce",
+"docura": "Moscatel"
+},
+"chandonbrut": {
+"estilo": "branco e rosé, seco",
+"docura": "Brut"
+},
+"chandonpassion": {
+"estilo": "rosé e branco, meio doces",
+"docura": "Demi-sec"
+},
+"concha": {
+"pais": "Chile",
+"uva": "Cabernet, Carménère, Merlot e Malbec"
+},
+"diablo": {
+"teor": "~13,5%"
+},
+"trivento": {
+"teor": "~14%"
+},
+"tarapaca": {
+"teor": "~13%"
+},
+"toro": {
+"teor": "~14%"
+},
+"mioloselecao": {
+"teor": "~12,5%",
+"uva": "Cabernet e Merlot"
+},
+"mioloreserva": {
+"uva": "Cabernet, Merlot e outras"
+},
+"casalgarcia": {
+"teor": "~9,5%",
+"uva": "corte branco ou rosé"
+},
+"bonsventos": {
+"teor": "~12,5%",
+"uva": "corte branco ou rosé"
+},
+"lambrusco": {
+"teor": "~8%",
+"uva": "Lambrusco, frisante"
+},
+"finjamos": {
+"uva": "Malbec ou corte"
+}
+}

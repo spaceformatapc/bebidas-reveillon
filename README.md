@@ -2,7 +2,9 @@
 
 Compara 14 cervejas, 22 vinhos, 8 espumantes e 32 destilados e licores pelo preço médio nos mercados de Campinas, e faz a conta de quanto o grupo precisa levar.
 
-A página é um arquivo só: baixe o `index.html` e abra no navegador.
+**Abrir: https://spaceformatapc.github.io/bebidas-reveillon/**
+
+A página é um arquivo só, então também funciona baixando o `index.html`.
 
 ## Personalizar
 
@@ -14,8 +16,8 @@ No topo de cada aba dá para mudar:
 
 O navegador guarda os números. Eles também vão no endereço, então o link já abre com a conta pronta:
 
-    index.html#cervejas?pessoas=12&cada=3&medida=12
-    index.html#vinhos?pessoas=8&cada=5&medida=150
+    https://spaceformatapc.github.io/bebidas-reveillon/#cervejas?pessoas=12&cada=3&medida=12
+    https://spaceformatapc.github.io/bebidas-reveillon/#vinhos?pessoas=8&cada=5&medida=150
 
 As abas são `cervejas`, `vinhos`, `espumantes` e `destilados`. Para mudar os valores iniciais, edite `par` e `PES` no script do `index.html`.
 
